@@ -1,7 +1,6 @@
 .DS_Store
 
 **/vendor/**
-.env
 composer
 composer.lock
 composer.phar
@@ -10,3 +9,5 @@ client_secret.json
 credentials.json
 token.json
 application_credentials.json
+config.bat
+node_modules
